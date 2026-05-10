@@ -1,0 +1,282 @@
+/* ============================================
+ * HAMBURGER.CSS
+ * Menu hambúrguer + painel lateral + overlay
+ * Mobile First - não deve falhar em celular
+ * ============================================ */
+
+/* ========== BOTÃO HAMBÚRGUER ========== */
+.btn-hamburguer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    gap: 5px;
+    -webkit-tap-highlight-color: transparent;
+    position: relative;
+    z-index: 1001;
+}
+
+.btn-hamburguer .linha {
+    display: block;
+    width: 24px;
+    height: 2.5px;
+    background: #1e293b;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    transform-origin: center;
+}
+
+/* Animação hambúrguer → X */
+.btn-hamburguer.ativo .linha:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+
+.btn-hamburguer.ativo .linha:nth-child(2) {
+    opacity: 0;
+}
+
+.btn-hamburguer.ativo .linha:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* ========== OVERLAY ========== */
+.menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.5);
+    z-index: 998;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.menu-overlay.visivel {
+    display: block;
+    opacity: 1;
+}
+
+/* ========== PAINEL DO MENU ========== */
+.menu-painel {
+    position: fixed;
+    top: 0;
+    right: -320px;
+    width: 300px;
+    max-width: 85vw;
+    height: 100%;
+    height: 100dvh;
+    background: #ffffff;
+    z-index: 999;
+    transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    box-shadow: -4px 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.menu-painel.aberto {
+    right: 0;
+}
+
+/* ========== CABEÇALHO DO MENU ========== */
+.menu-cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--espaco-lg);
+    border-bottom: 1px solid var(--cor-borda);
+    position: sticky;
+    top: 0;
+    background: #ffffff;
+    z-index: 2;
+    min-height: 56px;
+}
+
+.menu-cabecalho-titulo {
+    font-size: var(--tamanho-base);
+    font-weight: 700;
+    color: var(--cor-texto);
+}
+
+.btn-fechar-menu {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: var(--cor-fundo-alt);
+    color: var(--cor-texto);
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* ========== CONTEÚDO DO MENU ========== */
+.menu-conteudo {
+    flex: 1;
+    padding: var(--espaco-md) 0;
+    overflow-y: auto;
+}
+
+/* ========== ITEM DE NÍVEL ========== */
+.menu-nivel {
+    border-bottom: 1px solid var(--cor-borda-alt);
+}
+
+.menu-nivel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--espaco-md) var(--espaco-lg);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background 0.15s ease;
+}
+
+.menu-nivel-header:active {
+    background: var(--cor-fundo-alt);
+}
+
+.menu-nivel-info {
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-md);
+}
+
+.menu-nivel-cor {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.menu-nivel-info strong {
+    display: block;
+    font-size: var(--tamanho-pequeno);
+    color: var(--cor-texto);
+}
+
+.menu-nivel-stats {
+    font-size: 11px;
+    color: var(--cor-texto-light);
+}
+
+.menu-nivel-seta {
+    font-size: 14px;
+    color: var(--cor-texto-light);
+    transition: transform 0.2s ease;
+}
+
+.menu-nivel-seta.aberto {
+    transform: rotate(90deg);
+}
+
+/* ========== LISTA DE TEMAS ========== */
+.menu-temas {
+    background: var(--cor-fundo-alt);
+    display: none;
+}
+
+.menu-tema {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--espaco-sm) var(--espaco-lg);
+    padding-left: 40px;
+    font-size: var(--tamanho-pequeno);
+    color: var(--cor-texto);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background 0.15s ease;
+    min-height: 44px;
+}
+
+.menu-tema:active {
+    background: rgba(0, 168, 132, 0.05);
+}
+
+.menu-tema.atual {
+    color: var(--cor-primaria);
+    font-weight: 600;
+    background: rgba(0, 168, 132, 0.05);
+}
+
+.menu-tema.concluido {
+    color: var(--cor-texto-suave);
+}
+
+.menu-tema-duracao {
+    font-size: 11px;
+    color: var(--cor-texto-light);
+}
+
+/* ========== FOOTER DO MENU ========== */
+.menu-footer {
+    padding: var(--espaco-lg);
+    border-top: 1px solid var(--cor-borda);
+    text-align: center;
+    font-size: 11px;
+    color: var(--cor-texto-light);
+    position: sticky;
+    bottom: 0;
+    background: #ffffff;
+}
+
+.menu-footer .marca {
+    font-weight: 700;
+    color: var(--cor-texto);
+    font-size: var(--tamanho-pequeno);
+}
+
+.menu-footer .marca span {
+    color: var(--cor-primaria);
+}
+
+/* ========== NAVEGAÇÃO (PRÓXIMO/ANTERIOR) ========== */
+.nav-rodape {
+    display: flex;
+    gap: var(--espaco-md);
+    padding: var(--espaco-lg) 0;
+    position: sticky;
+    bottom: 0;
+    background: var(--cor-fundo);
+    border-top: 1px solid var(--cor-borda-alt);
+}
+
+.nav-rodape .btn {
+    flex: 1;
+}
+
+/* ========== INDICADOR DE YOUTUBE ========== */
+.menu-youtube-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #ff0000;
+    color: #ffffff;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+    margin-left: var(--espaco-sm);
+}
+
+/* ========== ESTADOS VAZIOS ========== */
+.menu-vazio {
+    text-align: center;
+    padding: var(--espaco-2xl);
+    color: var(--cor-texto-light);
+    font-size: var(--tamanho-pequeno);
+}

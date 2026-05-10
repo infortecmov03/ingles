@@ -1,0 +1,180 @@
+{
+  "id": "pre-a1-01",
+  "nivel": "pre-a1",
+  "titulo": "O que é o Inglês?",
+  "ordem": 1,
+  "duracao": 8,
+  "descricao": "Antes de aprender inglês, precisas entender o que é o inglês. Não é português com sotaque. É outra música, outro ritmo, outra forma de usar a boca.",
+  "objetivo": "Compreender que inglês é um sistema linguístico diferente do português",
+  
+  "video": {
+    "youtubeId": "",
+    "titulo": "",
+    "duracao": "",
+    "idioma": "pt",
+    "nota": "Preenche o youtubeId quando o vídeo estiver pronto"
+  },
+  
+  "vocabulario": [
+    { "pt": "inglês", "en": "English", "tipo": "substantivo" },
+    { "pt": "língua", "en": "language", "tipo": "substantivo" },
+    { "pt": "música", "en": "music", "tipo": "substantivo" },
+    { "pt": "ritmo", "en": "rhythm", "tipo": "substantivo" },
+    { "pt": "boca", "en": "mouth", "tipo": "substantivo" },
+    { "pt": "som", "en": "sound", "tipo": "substantivo" },
+    { "pt": "diferente", "en": "different", "tipo": "adjetivo" },
+    { "pt": "difícil", "en": "difficult", "tipo": "adjetivo" },
+    { "pt": "em todo o lado", "en": "everywhere", "tipo": "advérbio" },
+    { "pt": "ouvir", "en": "to listen", "tipo": "verbo" },
+    { "pt": "falar", "en": "to speak", "tipo": "verbo" },
+    { "pt": "aprender", "en": "to learn", "tipo": "verbo" },
+    { "pt": "precisar", "en": "to need", "tipo": "verbo" },
+    { "pt": "usar", "en": "to use", "tipo": "verbo" },
+    { "pt": "sotaque", "en": "accent", "tipo": "substantivo" }
+  ],
+  
+  "frases": [
+    {
+      "id": "pre-a1-01-001",
+      "pt": "Inglês não é português com sotaque.",
+      "en": "English is not Portuguese with an accent.",
+      "ipa": "/ˈɪŋɡlɪʃ ɪz nɑt ˈpɔrtʃəɡiːz wɪð æn ˈæksɛnt/",
+      "audioText": "English is not Portuguese with an accent.",
+      "exemplo": {
+        "en": "Many people think English is just Portuguese with an accent. It is not.",
+        "pt": "Muitas pessoas pensam que inglês é só português com sotaque. Não é."
+      },
+      "nota": "Cada língua tem a sua própria 'música' interna. O ritmo do inglês é completamente diferente do português.",
+      "categoria": "conceito",
+      "dificuldade": 1,
+      "tags": ["inglês", "português", "sotaque", "negação"]
+    },
+    {
+      "id": "pre-a1-01-002",
+      "pt": "Inglês é outra música, outro ritmo.",
+      "en": "English is a different music, a different rhythm.",
+      "ipa": "/ˈɪŋɡlɪʃ ɪz ə ˈdɪfrənt ˈmjuzɪk ə ˈdɪfrənt ˈrɪðəm/",
+      "audioText": "English is a different music, a different rhythm.",
+      "exemplo": {
+        "en": "Close your eyes. Listen. English has a different rhythm.",
+        "pt": "Fecha os olhos. Ouve. O inglês tem um ritmo diferente."
+      },
+      "nota": "Tenta bater palmas ao ritmo de uma frase em inglês. O stress (sílaba tónica) é tudo.",
+      "categoria": "conceito",
+      "dificuldade": 1,
+      "tags": ["música", "ritmo", "diferente"]
+    },
+    {
+      "id": "pre-a1-01-003",
+      "pt": "Precisas de usar músculos diferentes da boca.",
+      "en": "You need to use different muscles in your mouth.",
+      "ipa": "/ju nid tə juz ˈdɪfrənt ˈmʌsəlz ɪn jər maʊθ/",
+      "audioText": "You need to use different muscles in your mouth.",
+      "exemplo": {
+        "en": "To speak English well, you need to train your mouth muscles.",
+        "pt": "Para falar inglês bem, precisas de treinar os músculos da boca."
+      },
+      "nota": "Inglês usa mais os lábios e a ponta da língua do que o português. Pratica em frente ao espelho!",
+      "categoria": "conceito",
+      "dificuldade": 1,
+      "tags": ["músculos", "boca", "precisar"]
+    },
+    {
+      "id": "pre-a1-01-004",
+      "pt": "Não é difícil. É diferente.",
+      "en": "It is not difficult. It is different.",
+      "ipa": "/ɪt ɪz nɑt ˈdɪfɪkəlt ɪt ɪz ˈdɪfrənt/",
+      "audioText": "It is not difficult. It is different.",
+      "exemplo": {
+        "en": "Remember: different does not mean difficult. You can learn this.",
+        "pt": "Lembra-te: diferente não significa difícil. Tu consegues aprender isto."
+      },
+      "nota": "O teu cérebro já aprendeu português, changana, macua... Ele também consegue aprender inglês.",
+      "categoria": "motivacao",
+      "dificuldade": 1,
+      "tags": ["difícil", "diferente", "motivação"]
+    },
+    {
+      "id": "pre-a1-01-005",
+      "pt": "O inglês está em todo o lado.",
+      "en": "English is everywhere.",
+      "ipa": "/ˈɪŋɡlɪʃ ɪz ˈɛvriˌwɛr/",
+      "audioText": "English is everywhere.",
+      "exemplo": {
+        "en": "On your phone, on TV, on the internet — English is everywhere.",
+        "pt": "No teu telefone, na TV, na internet — o inglês está em todo o lado."
+      },
+      "nota": "Já estás rodeado de inglês. Agora vais aprender a compreendê-lo, em vez de ignorá-lo.",
+      "categoria": "motivacao",
+      "dificuldade": 1,
+      "tags": ["inglês", "todo lado", "presente"]
+    },
+    {
+      "id": "pre-a1-01-006",
+      "pt": "Vais aprender a ouvir antes de falar.",
+      "en": "You are going to learn to listen before you speak.",
+      "ipa": "/ju ɑr ˈɡoʊɪŋ tə lɜrn tə ˈlɪsən bɪˈfɔr ju spiːk/",
+      "audioText": "You are going to learn to listen before you speak.",
+      "exemplo": {
+        "en": "First, listen. Then, understand. Finally, speak.",
+        "pt": "Primeiro, ouve. Depois, entende. Finalmente, fala."
+      },
+      "nota": "Um bebé ouve durante 1 ano antes de falar. Tu vais seguir o mesmo processo natural.",
+      "categoria": "metodo",
+      "dificuldade": 2,
+      "tags": ["ouvir", "falar", "método", "futuro"]
+    }
+  ],
+  
+  "exercicios": {
+    "traduzir": [
+      { "id": "ex-pre-a1-01-t01", "pt": "Inglês não é português com sotaque.", "en": "English is not Portuguese with an accent." },
+      { "id": "ex-pre-a1-01-t02", "pt": "Não é difícil. É diferente.", "en": "It is not difficult. It is different." }
+    ],
+    "ditado": [
+      { "id": "ex-pre-a1-01-d01", "audio": "English is everywhere.", "en": "English is everywhere." },
+      { "id": "ex-pre-a1-01-d02", "audio": "It is not difficult. It is different.", "en": "It is not difficult. It is different." }
+    ],
+    "completar": [
+      { 
+        "id": "ex-pre-a1-01-c01", 
+        "frase": "English is not ___ with an accent.", 
+        "opcoes": ["Portuguese", "Portugal", "Português"], 
+        "correta": "Portuguese" 
+      },
+      { 
+        "id": "ex-pre-a1-01-c02", 
+        "frase": "It is not difficult. It is ___.", 
+        "opcoes": ["different", "difficult", "easy"], 
+        "correta": "different" 
+      }
+    ]
+  },
+  
+  "techTouch": [
+    {
+      "id": "tt-pre-a1-01-001",
+      "pt": "A tela do computador está em inglês.",
+      "en": "The computer screen is in English.",
+      "ipa": "/ðə kəmˈpjutər skriːn ɪz ɪn ˈɪŋɡlɪʃ/",
+      "audioText": "The computer screen is in English.",
+      "exemplo": {
+        "en": "Look at your phone. Most buttons are in English.",
+        "pt": "Olha para o teu telefone. A maioria dos botões está em inglês."
+      },
+      "nota": "On/Off, Settings, Save, Delete, Send — tudo inglês que já vês todos os dias sem perceber."
+    },
+    {
+      "id": "tt-pre-a1-01-002",
+      "pt": "Os programadores usam inglês para escrever código.",
+      "en": "Developers use English to write code.",
+      "ipa": "/dɪˈveləpərz juz ˈɪŋɡlɪʃ tə raɪt koʊd/",
+      "audioText": "Developers use English to write code.",
+      "exemplo": {
+        "en": "Code is written in English. Keywords like 'if', 'while', 'return' are English.",
+        "pt": "O código é escrito em inglês. Palavras como 'if', 'while', 'return' são inglês."
+      },
+      "nota": "Quando aprenderes a programar, já vais conhecer estas palavras em inglês."
+    }
+  ]
+}

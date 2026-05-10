@@ -1,0 +1,94 @@
+{
+  "niveis": [
+    {
+      "id": "pre-a1",
+      "nome": "Pré-Consciência Linguística",
+      "ordem": -2,
+      "cor": "#f59e0b",
+      "totalTemas": 12,
+      "totalFrases": 64,
+      "descricao": "O despertar para a língua inglesa. Antes de falar, é preciso ouvir.",
+      "icone": "👂"
+    },
+    {
+      "id": "pre-a0",
+      "nome": "Primeiros Sons e Palavras",
+      "ordem": -1,
+      "cor": "#f97316",
+      "totalTemas": 12,
+      "totalFrases": 64,
+      "descricao": "Sons, objetos e primeiras palavras isoladas.",
+      "icone": "🗣️"
+    },
+    {
+      "id": "a0",
+      "nome": "Micro-Frases",
+      "ordem": 0,
+      "cor": "#ef4444",
+      "totalTemas": 12,
+      "totalFrases": 81,
+      "descricao": "Frases de 2-3 palavras. O aluno começa a juntar peças.",
+      "icone": "🧩"
+    },
+    {
+      "id": "a1",
+      "nome": "Starter",
+      "ordem": 1,
+      "cor": "#00a884",
+      "totalTemas": 12,
+      "totalFrases": 89,
+      "descricao": "Primeiras frases completas. Apresentar-se, rotina, gostos.",
+      "icone": "🌱"
+    },
+    {
+      "id": "a2",
+      "nome": "Elementary",
+      "ordem": 2,
+      "cor": "#0ea5e9",
+      "totalTemas": 12,
+      "totalFrases": 96,
+      "descricao": "Pequenas narrativas. Passado, futuro, comparações.",
+      "icone": "📖"
+    },
+    {
+      "id": "b1",
+      "nome": "Intermediate",
+      "ordem": 3,
+      "cor": "#8b5cf6",
+      "totalTemas": 12,
+      "totalFrases": 102,
+      "descricao": "Conversa real. Conselhos, possibilidades, phrasal verbs.",
+      "icone": "💬"
+    },
+    {
+      "id": "b2",
+      "nome": "Upper-Intermediate",
+      "ordem": 4,
+      "cor": "#ec4899",
+      "totalTemas": 12,
+      "totalFrases": 104,
+      "descricao": "Inglês profissional. E-mails, reuniões, condicionais avançados.",
+      "icone": "💼"
+    },
+    {
+      "id": "c1",
+      "nome": "Advanced",
+      "ordem": 5,
+      "cor": "#14b8a6",
+      "totalTemas": 12,
+      "totalFrases": 96,
+      "descricao": "Fluência cultural. Hedging, sarcasmo, apresentações.",
+      "icone": "🎯"
+    },
+    {
+      "id": "c2",
+      "nome": "Mastery",
+      "ordem": 6,
+      "cor": "#6366f1",
+      "totalTemas": 10,
+      "totalFrases": 76,
+      "descricao": "Maestria near-native. Escrita académica, negociação, nuances.",
+      "icone": "👑"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "a1",
+  "nome": "Starter",
+  "ordem": 1,
+  "cor": "#00a884",
+  "descricao": "Primeiras frases completas. Aqui o aluno aprende a existir na língua — apresentar-se, falar da rotina, dizer o que gosta.",
+  "objetivo": "Comunicar informações pessoais básicas em frases completas",
+  "preRequisito": "Ter concluído o nível A0 (Micro-frases)",
+  "totalTemas": 12,
+  "temas": [
+    { "id": "a1-01", "titulo": "Apresentação Completa", "ordem": 1, "duracao": 12, "frases": 8 },
+    { "id": "a1-02", "titulo": "Cumprimentos por Hora", "ordem": 2, "duracao": 10, "frases": 7 },
+    { "id": "a1-03", "titulo": "Como Estás? (How are you?)", "ordem": 3, "duracao": 10, "frases": 7 },
+    { "id": "a1-04", "titulo": "O Meu Trabalho (I am a...)", "ordem": 4, "duracao": 12, "frases": 8 },
+    { "id": "a1-05", "titulo": "O Meu Dia (Rotina Matinal)", "ordem": 5, "duracao": 12, "frases": 8 },
+    { "id": "a1-06", "titulo": "Horas (What time is it?)", "ordem": 6, "duracao": 10, "frases": 7 },
+    { "id": "a1-07", "titulo": "Dias da Semana", "ordem": 7, "duracao": 10, "frases": 7 },
+    { "id": "a1-08", "titulo": "Meses e Estações", "ordem": 8, "duracao": 10, "frases": 7 },
+    { "id": "a1-09", "titulo": "Corpo e Saúde", "ordem": 9, "duracao": 10, "frases": 7 },
+    { "id": "a1-10", "titulo": "A Minha Casa (There is/are)", "ordem": 10, "duracao": 12, "frases": 8 },
+    { "id": "a1-11", "titulo": "Roupa e Compras", "ordem": 11, "duracao": 10, "frases": 7 },
+    { "id": "a1-12", "titulo": "Gostos (I like / I don't like)", "ordem": 12, "duracao": 12, "frases": 8 }
+  ]
+}

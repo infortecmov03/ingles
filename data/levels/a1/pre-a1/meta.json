@@ -1,0 +1,25 @@
+{
+  "id": "pre-a1",
+  "nome": "Pré-Consciência Linguística",
+  "ordem": -2,
+  "cor": "#f59e0b",
+  "icone": "👂",
+  "descricao": "O despertar para a língua inglesa. Antes de falar, é preciso ouvir. Inglês é outra música, outro ritmo, outra boca.",
+  "objetivo": "Reconhecer que inglês é um sistema sonoro diferente do português",
+  "preRequisito": "Saber ler em português",
+  "totalTemas": 12,
+  "temas": [
+    { "id": "pre-a1-01", "titulo": "O que é o Inglês?", "ordem": 1, "duracao": 8, "frases": 6 },
+    { "id": "pre-a1-02", "titulo": "Ouvir Sem Entender (Banho Sonoro)", "ordem": 2, "duracao": 6, "frases": 4 },
+    { "id": "pre-a1-03", "titulo": "A Boca do Inglês (Músculos)", "ordem": 3, "duracao": 7, "frases": 5 },
+    { "id": "pre-a1-04", "titulo": "Sons Que Não Existem em PT - TH", "ordem": 4, "duracao": 10, "frases": 6 },
+    { "id": "pre-a1-05", "titulo": "Sons Que Não Existem em PT - R, H e L", "ordem": 5, "duracao": 10, "frases": 6 },
+    { "id": "pre-a1-06", "titulo": "Vogais Que Enganam - Parte 1", "ordem": 6, "duracao": 8, "frases": 5 },
+    { "id": "pre-a1-07", "titulo": "Vogais Que Enganam - Parte 2", "ordem": 7, "duracao": 8, "frases": 5 },
+    { "id": "pre-a1-08", "titulo": "O Alfabeto A-M (Nome vs Som)", "ordem": 8, "duracao": 10, "frases": 6 },
+    { "id": "pre-a1-09", "titulo": "O Alfabeto N-Z (Nome vs Som)", "ordem": 9, "duracao": 10, "frases": 6 },
+    { "id": "pre-a1-10", "titulo": "Soar vs Ser (GHOTI = FISH)", "ordem": 10, "duracao": 8, "frases": 5 },
+    { "id": "pre-a1-11", "titulo": "Palavra Inteira (Sight Words)", "ordem": 11, "duracao": 7, "frases": 5 },
+    { "id": "pre-a1-12", "titulo": "Ritmo e Sílaba (Word Stress)", "ordem": 12, "duracao": 8, "frases": 5 }
+  ]
+}

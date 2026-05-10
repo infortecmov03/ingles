@@ -1,0 +1,194 @@
+{
+  "id": "a1-01",
+  "nivel": "a1",
+  "titulo": "Apresentação Completa",
+  "ordem": 1,
+  "duracao": 12,
+  "descricao": "Aprende a dizer quem és, de onde vens, quantos anos tens e o que fazes.",
+  "objetivo": "Fazer uma apresentação pessoal completa de 30 segundos",
+  
+  "vocabulario": [
+    { "pt": "nome", "en": "name", "tipo": "substantivo" },
+    { "pt": "idade", "en": "age", "tipo": "substantivo" },
+    { "pt": "cidade", "en": "city", "tipo": "substantivo" },
+    { "pt": "país", "en": "country", "tipo": "substantivo" },
+    { "pt": "trabalho", "en": "job", "tipo": "substantivo" },
+    { "pt": "ano", "en": "year", "tipo": "substantivo" },
+    { "pt": "programador", "en": "developer", "tipo": "substantivo" },
+    { "pt": "estudante", "en": "student", "tipo": "substantivo" },
+    { "pt": "prazer", "en": "pleasure", "tipo": "substantivo" },
+    { "pt": "conhecer", "en": "to meet", "tipo": "verbo" },
+    { "pt": "morar", "en": "to live", "tipo": "verbo" },
+    { "pt": "trabalhar", "en": "to work", "tipo": "verbo" }
+  ],
+  
+  "frases": [
+    {
+      "id": "a1-01-001",
+      "pt": "O meu nome é Fernando.",
+      "en": "My name is Fernando.",
+      "ipa": "/maɪ neɪm ɪz fərˈnændoʊ/",
+      "audioText": "My name is Fernando.",
+      "exemplo": {
+        "en": "My name is Fernando and I am from Matola.",
+        "pt": "O meu nome é Fernando e sou da Matola."
+      },
+      "nota": "My name is = apresentação formal. I'm = apresentação informal. Ambos corretos.",
+      "categoria": "apresentacao",
+      "dificuldade": 1,
+      "tags": ["nome", "verbo-ser", "formal"]
+    },
+    {
+      "id": "a1-01-002",
+      "pt": "Eu sou o Fernando.",
+      "en": "I am Fernando.",
+      "ipa": "/aɪ æm fərˈnændoʊ/",
+      "audioText": "I am Fernando.",
+      "exemplo": {
+        "en": "Hi, I am Fernando. Nice to meet you.",
+        "pt": "Olá, eu sou o Fernando. Prazer em conhecer-te."
+      },
+      "nota": "I am = forma contraída I'm. São a mesma coisa. I'm é mais rápido e natural.",
+      "categoria": "apresentacao",
+      "dificuldade": 1,
+      "tags": ["nome", "verbo-ser", "informal"]
+    },
+    {
+      "id": "a1-01-003",
+      "pt": "Sou de Maputo.",
+      "en": "I am from Maputo.",
+      "ipa": "/aɪ æm frʌm məˈpuːtoʊ/",
+      "audioText": "I am from Maputo.",
+      "exemplo": {
+        "en": "I am from Maputo, the capital of Mozambique.",
+        "pt": "Sou de Maputo, a capital de Moçambique."
+      },
+      "nota": "From = origem. Não se diz 'I am in Maputo' para origem. 'In' = localização atual.",
+      "categoria": "origem",
+      "dificuldade": 1,
+      "tags": ["cidade", "preposicao", "from"]
+    },
+    {
+      "id": "a1-01-004",
+      "pt": "Tenho 20 anos.",
+      "en": "I am 20 years old.",
+      "ipa": "/aɪ æm ˈtwɛnti jɪrz oʊld/",
+      "audioText": "I am 20 years old.",
+      "exemplo": {
+        "en": "I am 20 years old and I study programming.",
+        "pt": "Tenho 20 anos e estudo programação."
+      },
+      "nota": "Em inglês usa-se o verbo 'to be' (am/is/are) para idade — não 'to have' (ter).",
+      "categoria": "idade",
+      "dificuldade": 2,
+      "tags": ["idade", "verbo-ser", "numeros"]
+    },
+    {
+      "id": "a1-01-005",
+      "pt": "Sou estudante.",
+      "en": "I am a student.",
+      "ipa": "/aɪ æm ə ˈstuːdənt/",
+      "audioText": "I am a student.",
+      "exemplo": {
+        "en": "I am a student. I study software development.",
+        "pt": "Sou estudante. Estudo desenvolvimento de software."
+      },
+      "nota": "Profissões e ocupações SEMPRE levam artigo 'a' ou 'an'. I am a student. I am a developer.",
+      "categoria": "profissao",
+      "dificuldade": 1,
+      "tags": ["profissao", "artigo", "a-an"]
+    },
+    {
+      "id": "a1-01-006",
+      "pt": "Sou programador.",
+      "en": "I am a developer.",
+      "ipa": "/aɪ æm ə dɪˈveləpər/",
+      "audioText": "I am a developer.",
+      "exemplo": {
+        "en": "I am a developer. I work with Python and JavaScript.",
+        "pt": "Sou programador. Trabalho com Python e JavaScript."
+      },
+      "nota": "Developer = programador (termo mais comum). Programmer também se usa mas developer é mais profissional.",
+      "categoria": "profissao",
+      "dificuldade": 2,
+      "tags": ["profissao", "tech", "artigo"]
+    },
+    {
+      "id": "a1-01-007",
+      "pt": "Moro na Matola.",
+      "en": "I live in Matola.",
+      "ipa": "/aɪ lɪv ɪn məˈtoʊlə/",
+      "audioText": "I live in Matola.",
+      "exemplo": {
+        "en": "I live in Matola, near Maputo.",
+        "pt": "Moro na Matola, perto de Maputo."
+      },
+      "nota": "Live in + cidade/país. Live at + endereço específico. I live at 123 Main Street.",
+      "categoria": "localizacao",
+      "dificuldade": 1,
+      "tags": ["morar", "preposicao", "in"]
+    },
+    {
+      "id": "a1-01-008",
+      "pt": "Prazer em conhecer-te.",
+      "en": "Nice to meet you.",
+      "ipa": "/naɪs tə miːt juː/",
+      "audioText": "Nice to meet you.",
+      "exemplo": {
+        "en": "Hello, I am Carla. Nice to meet you.",
+        "pt": "Olá, sou a Carla. Prazer em conhecer-te."
+      },
+      "nota": "Nice to meet you = ao conhecer alguém. Nice to see you = ao reencontrar alguém que já conheces.",
+      "categoria": "cumprimento",
+      "dificuldade": 1,
+      "tags": ["apresentacao", "formal", "prazer"]
+    }
+  ],
+  
+  "exercicios": {
+    "traduzir": [
+      { "id": "ex-a1-01-t01", "pt": "Sou de Maputo.", "en": "I am from Maputo." },
+      { "id": "ex-a1-01-t02", "pt": "Tenho 20 anos.", "en": "I am 20 years old." },
+      { "id": "ex-a1-01-t03", "pt": "Sou programador.", "en": "I am a developer." },
+      { "id": "ex-a1-01-t04", "pt": "Moro na Matola.", "en": "I live in Matola." },
+      { "id": "ex-a1-01-t05", "pt": "Prazer em conhecer-te.", "en": "Nice to meet you." }
+    ],
+    "ditado": [
+      { "id": "ex-a1-01-d01", "audio": "I am from Maputo.", "en": "I am from Maputo." },
+      { "id": "ex-a1-01-d02", "audio": "I am a developer.", "en": "I am a developer." },
+      { "id": "ex-a1-01-d03", "audio": "Nice to meet you.", "en": "Nice to meet you." }
+    ],
+    "completar": [
+      { "id": "ex-a1-01-c01", "frase": "I ___ from Maputo.", "opcoes": ["am", "is", "are"], "correta": "am" },
+      { "id": "ex-a1-01-c02", "frase": "I am ___ developer.", "opcoes": ["a", "an", "the"], "correta": "a" },
+      { "id": "ex-a1-01-c03", "frase": "Nice ___ meet you.", "opcoes": ["to", "for", "in"], "correta": "to" }
+    ]
+  },
+  
+  "techTouch": [
+    {
+      "id": "tt-a1-01-001",
+      "pt": "Sou programador moçambicano.",
+      "en": "I am a Mozambican developer.",
+      "ipa": "/aɪ æm ə ˌmoʊzæmˈbiːkən dɪˈveləpər/",
+      "audioText": "I am a Mozambican developer.",
+      "exemplo": {
+        "en": "I am a Mozambican developer. I build mobile apps.",
+        "pt": "Sou programador moçambicano. Construo aplicativos móveis."
+      },
+      "nota": "Mozambican = nacionalidade. Developer = profissão. Ordem: nacionalidade antes da profissão."
+    },
+    {
+      "id": "tt-a1-01-002",
+      "pt": "Estudo programação todos os dias.",
+      "en": "I study programming every day.",
+      "ipa": "/aɪ ˈstʌdi ˈproʊɡræmɪŋ ˈɛvri deɪ/",
+      "audioText": "I study programming every day.",
+      "exemplo": {
+        "en": "I study programming every day. I want to be a full-stack developer.",
+        "pt": "Estudo programação todos os dias. Quero ser programador full-stack."
+      },
+      "nota": "Every day (separado) = cada dia. Everyday (junto) = comum/cotidiano. São diferentes!"
+    }
+  ]
+}

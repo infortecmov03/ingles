@@ -1,0 +1,337 @@
+/* ============================================
+ * COMPONENTS.CSS
+ * Cards, botões, inputs, badges
+ * ============================================ */
+
+/* ========== CARD ========== */
+.card {
+    background: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-lg);
+    padding: var(--espaco-lg);
+    box-shadow: var(--sombra-sm);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:active {
+    box-shadow: var(--sombra-lg);
+}
+
+.card-clickable {
+    cursor: pointer;
+}
+
+.card-clickable:hover {
+    border-color: var(--cor-primaria);
+}
+
+/* ========== CARD DE NÍVEL ========== */
+.card-nivel {
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-md);
+    padding: var(--espaco-lg);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.card-nivel:hover {
+    border-color: var(--cor-primaria);
+}
+
+.card-nivel-icone {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--raio-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--tamanho-grande);
+    font-weight: 700;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.card-nivel-info {
+    flex: 1;
+}
+
+.card-nivel-nome {
+    font-weight: 700;
+    font-size: var(--tamanho-base);
+    color: var(--cor-texto);
+}
+
+.card-nivel-desc {
+    font-size: var(--tamanho-pequeno);
+    color: var(--cor-texto-suave);
+    margin-top: 2px;
+}
+
+.card-nivel-meta {
+    font-size: 11px;
+    color: var(--cor-texto-light);
+    margin-top: var(--espaco-xs);
+}
+
+.card-nivel-seta {
+    color: var(--cor-texto-light);
+    font-size: var(--tamanho-grande);
+}
+
+/* ========== CARD DE LIÇÃO ========== */
+.card-licao {
+    background: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-lg);
+    padding: var(--espaco-lg);
+    box-shadow: var(--sombra-sm);
+    transition: all 0.2s ease;
+}
+
+.card-licao:active {
+    box-shadow: var(--sombra-md);
+    border-color: var(--cor-primaria);
+}
+
+.card-licao-tema {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--cor-primaria);
+    font-weight: 700;
+    margin-bottom: var(--espaco-xs);
+}
+
+.card-licao-titulo {
+    font-size: var(--tamanho-base);
+    font-weight: 700;
+    color: var(--cor-texto);
+    margin-bottom: var(--espaco-xs);
+}
+
+.card-licao-desc {
+    font-size: var(--tamanho-pequeno);
+    color: var(--cor-texto-suave);
+    margin-bottom: var(--espaco-md);
+    line-height: 1.5;
+}
+
+.card-licao-stats {
+    display: flex;
+    gap: var(--espaco-md);
+    font-size: 12px;
+    color: var(--cor-texto-light);
+}
+
+/* ========== BOTÕES ========== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--espaco-sm);
+    min-height: var(--toque-min);
+    border-radius: var(--raio-md);
+    font-size: var(--tamanho-base);
+    font-weight: 600;
+    font-family: var(--fonte);
+    border: none;
+    cursor: pointer;
+    padding: 0 var(--espaco-xl);
+    transition: all 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* Primário */
+.btn-primario {
+    background: var(--cor-primaria);
+    color: #ffffff;
+}
+
+.btn-primario:hover {
+    background: var(--cor-primaria-hover);
+}
+
+/* Secundário */
+.btn-secundario {
+    background: var(--cor-fundo-alt);
+    color: var(--cor-texto);
+    border: 1px solid var(--cor-borda);
+}
+
+.btn-secundario:hover {
+    background: var(--cor-borda-alt);
+}
+
+/* Áudio */
+.btn-audio {
+    background: var(--cor-fundo-alt);
+    color: var(--cor-primaria);
+    font-size: 18px;
+    min-height: 44px;
+    padding: 0 var(--espaco-lg);
+}
+
+.btn-audio:hover {
+    background: var(--cor-borda);
+}
+
+/* Toggle */
+.btn-toggle {
+    background: transparent;
+    color: var(--cor-texto-suave);
+    border: 1px solid var(--cor-borda);
+    font-size: var(--tamanho-pequeno);
+    min-height: 36px;
+    padding: 0 var(--espaco-md);
+    border-radius: var(--raio-sm);
+}
+
+.btn-toggle.ativo {
+    background: var(--cor-primaria);
+    color: #ffffff;
+    border-color: var(--cor-primaria);
+}
+
+/* Bloco (largura total) */
+.btn-bloco {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Pequeno */
+.btn-sm {
+    min-height: 36px;
+    font-size: var(--tamanho-pequeno);
+    padding: 0 var(--espaco-md);
+}
+
+/* ========== BADGE ========== */
+.badge {
+    display: inline-block;
+    background: #f0fdf7;
+    color: var(--cor-primaria);
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: var(--raio-sm);
+    font-weight: 600;
+}
+
+.badge-concluido {
+    background: var(--cor-sucesso-bg);
+    color: #15803d;
+}
+
+.badge-em-progresso {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.badge-bloqueado {
+    background: var(--cor-fundo-alt);
+    color: var(--cor-texto-light);
+}
+
+/* ========== INPUT ========== */
+.input {
+    width: 100%;
+    background: var(--cor-fundo-alt);
+    border: 2px solid var(--cor-borda);
+    border-radius: var(--raio-md);
+    padding: var(--espaco-md) var(--espaco-lg);
+    color: var(--cor-texto);
+    font-size: var(--tamanho-base);
+    font-family: var(--fonte);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 3px rgba(0, 168, 132, 0.1);
+}
+
+.input::placeholder {
+    color: var(--cor-texto-light);
+}
+
+/* ========== PROGRESS BAR ========== */
+.progresso {
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-md);
+    background: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-lg);
+    padding: var(--espaco-md) var(--espaco-lg);
+    box-shadow: var(--sombra-sm);
+}
+
+.progresso-nivel {
+    background: #f0fdf7;
+    color: var(--cor-primaria);
+    font-weight: 700;
+    font-size: var(--tamanho-pequeno);
+    padding: var(--espaco-xs) var(--espaco-sm);
+    border-radius: var(--raio-sm);
+    white-space: nowrap;
+}
+
+.progresso-track {
+    flex: 1;
+    height: 8px;
+    background: var(--cor-fundo-alt);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progresso-fill {
+    height: 100%;
+    background: var(--cor-primaria);
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.progresso-pct {
+    font-size: var(--tamanho-pequeno);
+    color: var(--cor-texto-suave);
+    font-weight: 600;
+    min-width: 36px;
+    text-align: right;
+}
+
+/* ========== TOGGLE PT/EN ========== */
+.toggle-container {
+    display: flex;
+    background: var(--cor-fundo-alt);
+    border-radius: var(--raio-md);
+    padding: 4px;
+    gap: 4px;
+}
+
+.toggle-container .btn-toggle {
+    flex: 1;
+    border: none;
+    background: transparent;
+    color: var(--cor-texto-suave);
+    border-radius: var(--raio-sm);
+}
+
+.toggle-container .btn-toggle.ativo {
+    background: var(--cor-card);
+    color: var(--cor-texto);
+    box-shadow: var(--sombra-sm);
+}
+
+/* ========== SEPARADOR ========== */
+.divider {
+    border: none;
+    border-top: 1px solid var(--cor-borda);
+    margin: var(--espaco-xl) 0;
+}

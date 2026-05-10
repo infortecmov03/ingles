@@ -1,0 +1,125 @@
+/* ============================================
+ * RESET.CSS
+ * Reset + Variáveis CSS + Configurações Base
+ * ============================================ */
+
+/* ========== RESET ========== */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== VARIÁVEIS CSS ========== */
+:root {
+    /* Cores - Light Theme (Grammarly-style) */
+    --cor-fundo: #ffffff;
+    --cor-fundo-alt: #f8fafc;
+    --cor-card: #ffffff;
+    --cor-borda: #e2e8f0;
+    --cor-borda-alt: #f1f5f9;
+    
+    --cor-texto: #1e293b;
+    --cor-texto-suave: #64748b;
+    --cor-texto-light: #94a3b8;
+    
+    --cor-primaria: #00a884;
+    --cor-primaria-hover: #008f6f;
+    --cor-secundaria: #0ea5e9;
+    
+    --cor-sucesso: #22c55e;
+    --cor-sucesso-bg: #f0fdf4;
+    --cor-sucesso-borda: #bbf7d0;
+    
+    --cor-erro: #ef4444;
+    --cor-erro-bg: #fef2f2;
+    --cor-erro-borda: #fecaca;
+    
+    --cor-aviso: #f59e0b;
+    --cor-aviso-bg: #fffbeb;
+    --cor-aviso-borda: #fde68a;
+    
+    --cor-footer: #0d2137;
+    --cor-footer-texto: #cbd5e1;
+    
+    /* Tipografia */
+    --fonte: 'Inter', 'Segoe UI', Arial, sans-serif;
+    --fonte-mono: 'Courier New', monospace;
+    --tamanho-base: 16px;
+    --tamanho-pequeno: 13px;
+    --tamanho-grande: 20px;
+    --tamanho-titulo: 24px;
+    
+    /* Espaçamento */
+    --espaco-xs: 4px;
+    --espaco-sm: 8px;
+    --espaco-md: 12px;
+    --espaco-lg: 16px;
+    --espaco-xl: 20px;
+    --espaco-2xl: 24px;
+    --espaco-3xl: 32px;
+    
+    /* Bordas */
+    --raio-sm: 6px;
+    --raio-md: 10px;
+    --raio-lg: 14px;
+    --raio-xl: 20px;
+    
+    /* Sombras */
+    --sombra-sm: 0 1px 2px rgba(0,0,0,0.03);
+    --sombra-md: 0 1px 3px rgba(0,0,0,0.06);
+    --sombra-lg: 0 4px 12px rgba(0,0,0,0.08);
+    
+    /* Alturas mínimas (acessibilidade touch) */
+    --toque-min: 48px;
+}
+
+/* ========== BASE ========== */
+html {
+    font-size: var(--tamanho-base);
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: var(--fonte);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.5;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ========== ACESSIBILIDADE ========== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ========== SELEÇÃO ========== */
+::selection {
+    background: rgba(0, 168, 132, 0.2);
+    color: var(--cor-texto);
+}
+
+/* ========== SCROLLBAR ========== */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--cor-borda);
+    border-radius: 3px;
+}
